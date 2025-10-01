@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>netframework4.5.2</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>preview</LangVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <VersionPrefix>1.0</VersionPrefix>
+    <Title>Path Editor</Title>
+    <Authors>Myitian</Authors>
+    <Description>适用于 Windows 的简单 Path 环境变量编辑器。A simple Path environment variable editor for Windows.</Description>
+    <PackageProjectUrl>https://github.com/Myitian/PathEditor</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Myitian/PathEditor</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+</Project>
